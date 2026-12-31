@@ -24,5 +24,19 @@
             <groupId>xmlunit</groupId>
             <artifactId>xmlunit</artifactId>
         </dependency>
+        <!-- Assertion attribute gold-set validation test
+             (AssertionAttributesGoldSetTest). ctakes-assertion brings in
+             ctakes-type-system (CONST domains) transitively; gson is
+             version-managed in the parent pom. -->
+        <dependency>
+            <groupId>org.apache.ctakes</groupId>
+            <artifactId>ctakes-assertion</artifactId>
+            <scope>test</scope>
+        </dependency>
+        <dependency>
+            <groupId>com.google.code.gson</groupId>
+            <artifactId>gson</artifactId>
+            <scope>test</scope>
+        </dependency>
     </dependencies>
 </project>
